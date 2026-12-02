@@ -121,7 +121,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 <p><b>Built and released on my own: Android and iPhone apps, a marketing site and a video tour.</b></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Work_in_Progress-eab308?style=flat-square" alt="Status: work in progress">&nbsp;
+  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
   <img src="https://img.shields.io/badge/Architecture-Offline--First-22c55e?style=flat-square" alt="Offline-First">&nbsp;
   <img src="https://img.shields.io/badge/Vision_AI-MobileNet_WASM-3b82f6?style=flat-square" alt="MobileNet WASM">
 </p>
