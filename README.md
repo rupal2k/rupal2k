@@ -8,7 +8,7 @@
 </picture>
 
 <p><b>Client Success &amp; Technical Operations Lead at <a href="https://www.vantagecircle.com">Vantage Circle</a></b><br>
-Enterprise SaaS delivery for the age of agents: 15+ enterprise rollouts, zero missed go-lives, and the automation that keeps them running.</p>
+Client success lead who also ships code: 15+ enterprise rollouts with zero missed go-lives, plus the automation and sites behind them.</p>
 
 <br>
 
@@ -26,18 +26,8 @@ Enterprise SaaS delivery for the age of agents: 15+ enterprise rollouts, zero mi
   <a href="#featured-systems"><b>Featured Systems</b></a> &nbsp;•&nbsp;
   <a href="#college-projects"><b>College Projects</b></a> &nbsp;•&nbsp;
   <a href="#technical-stack"><b>Technical Stack</b></a> &nbsp;•&nbsp;
-  <a href="#core-competencies"><b>Core Competencies</b></a> &nbsp;•&nbsp;
   <a href="#github-telemetry"><b>GitHub Telemetry</b></a>
 </p>
-
-<br>
-
-<!-- TERMINAL BANNER (dark/light adaptive) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="rupal.sh --live">
-</picture>
 
 </div>
 
@@ -68,6 +58,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 <!-- 4B International (client project, private repository) -->
 <h3>4B International Solar</h3>
 <p>Website for a rooftop solar installer in Assam · PM Surya Ghar</p>
+<p><b>Took a local installer from no website to a bilingual site on its own domain, tested before every deploy.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
@@ -96,6 +87,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 <!-- Vantage Fit Welcome Site (company project, private repository) -->
 <h3>Vantage Fit Welcome Site</h3>
 <p>Onboarding guide for the Vantage Fit app · Vantage Circle</p>
+<p><b>Moved the onboarding site off Lovable with no change in behaviour; now WCAG 2.1 AA with zero console errors.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
@@ -123,14 +115,10 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <br>
 
-<!-- OpenFettle Spotlight Feature -->
-<a href="https://github.com/rupal2k/openfettle">
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-openfettle-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-openfettle-light.svg">
-  <img src="assets/card-openfettle-dark.svg" width="60%" alt="OpenFettle">
-</picture>
-</a>
+<!-- OpenFettle (open source) -->
+<h3>OpenFettle</h3>
+<p>Self-hosted gym, body-weight and nutrition tracker with on-device AI vision · Open source</p>
+<p><b>Built and released on my own: Android and iPhone apps, a marketing site and a video tour.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Work_in_Progress-eab308?style=flat-square" alt="Status: work in progress">&nbsp;
@@ -152,7 +140,6 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 </a>
 
 <p align="center">
-  <sub><b>OpenFettle</b> · Self-hosted Gym, Body-Weight & Nutrition Tracker with On-Device AI Vision</sub><br>
   <sub><a href="https://openfettle.scar9669.workers.dev/"><b>Website ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle"><b>Explore Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/releases/latest/download/app-release.apk"><b>Download Signed APK ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/blob/main/docs/ARCHITECTURE.md"><b>Architecture Docs ↗</b></a></sub>
 </p>
 
@@ -160,7 +147,8 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <!-- Clinical Event Verification (proposal, private repository) -->
 <h3>Clinical Event Verification</h3>
-<p>Proposal and working prototype · verify yearly health checks without HR seeing the diagnosis</p>
+<p>Proposal and working prototype · Health and HR</p>
+<p><b>Lets HR confirm a yearly health check was done without ever seeing the diagnosis.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Prototype-eab308?style=flat-square" alt="Status: prototype">&nbsp;
@@ -311,50 +299,20 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 ---
 
-<div id="core-competencies"></div>
-
-## 🎯 Core Competencies & Domain Expertise
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" align="center" valign="middle">
-
-<!-- Operational & domain competencies radar -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-  <img src="assets/radar-dark.svg" width="400" alt="Operational Competencies Radar">
-</picture>
-
-<p align="center"><sub><b>Operational Leadership & Client Delivery</b></sub></p>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
-<!-- Technical domain & tooling radar -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-langs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-  <img src="assets/radar-langs-dark.svg" width="400" alt="Technical Tooling Radar">
-</picture>
-
-<p align="center"><sub><b>Technical Architecture & Systems Tooling</b></sub></p>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
 <div id="github-telemetry"></div>
 
 ## 📊 Live GitHub Telemetry
 
 <div align="center">
+
+<!-- TERMINAL BANNER (dark/light adaptive), moved here from the header -->
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" width="100%" alt="rupal.sh --live">
+</picture>
+
+<br><br>
 
 <table>
 <tr>
