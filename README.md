@@ -117,7 +117,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <!-- OpenFettle (open source) -->
 <h3>OpenFettle</h3>
-<p>Self-hosted gym, body-weight and nutrition tracker with on-device AI vision · Open source</p>
+<p>Self-hosted gym, body-weight and nutrition tracker with on-device AI vision · Open source · <a href="https://openfettle.dpdns.org/">openfettle.dpdns.org</a></p>
 <p><b>Built and released on my own: Android and iPhone apps, a marketing site and a video tour.</b></p>
 
 <p align="center">
@@ -135,7 +135,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
   <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="34" height="34" alt="Android (Capacitor)"></a>
 </p>
 
-<a href="https://github.com/rupal2k/openfettle">
+<a href="https://openfettle.dpdns.org/">
   <img src="assets/screenshots/openfit-carousel.gif" width="340" alt="OpenFettle App Walkthrough Carousel" style="border-radius: 12px; border: 1px solid #30363d;">
 </a>
 
