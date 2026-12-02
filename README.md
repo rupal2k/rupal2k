@@ -65,6 +65,34 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <div id="flagship-engineering" align="center">
 
+<!-- 4B International (client project, private repository) -->
+<h3>4B International Solar</h3>
+<p>Website for a rooftop solar installer in Assam · PM Surya Ghar</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
+  <img src="https://img.shields.io/badge/CI%2FCD-Guard_rails_+_auto_deploy-3b82f6?style=flat-square" alt="CI/CD with guard rails and auto deploy">&nbsp;
+  <img src="https://img.shields.io/badge/Security-Strict_CSP_+_HSTS-a3e635?style=flat-square" alt="Strict CSP and HSTS">
+</p>
+
+<p align="center">
+  <a href="https://workers.cloudflare.com" target="_blank" rel="noreferrer"><img src="assets/icons/cloudflare.svg" width="34" height="34" alt="Cloudflare Workers and R2"></a>&nbsp;
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="assets/icons/githubactions.svg" width="34" height="34" alt="GitHub Actions"></a>&nbsp;
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="assets/icons/nodejs.svg" width="34" height="34" alt="Node.js"></a>
+</p>
+
+<a href="https://4binternational.com/">
+  <img src="assets/screenshots/4binternational.webp" width="70%" alt="4B International website: hero with 250+ successful solar installations across Assam, Assamese tagline and a solar panel on grass" style="border-radius: 12px; border: 1px solid #30363d;">
+</a>
+
+<p align="left">
+  A bilingual (English and Assamese) site for an APDCL-empanelled installer. Visitors see the subsidy calculator, a district map of real installations with photos, a live estimate of how much power solar is producing in Assam right now, and five short care videos made for the client.<br>
+  It runs on Cloudflare Workers with videos streamed from R2. Every push runs tests and guard-rail checks in GitHub Actions before it deploys to the custom domain.<br>
+  <sub><a href="https://4binternational.com/"><b>Live Site ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
+</p>
+
+<br>
+
 <!-- Vantage Fit Welcome Site (company project, private repository) -->
 <h3>Vantage Fit Welcome Site</h3>
 <p>Onboarding guide for the Vantage Fit app · Vantage Circle</p>
@@ -91,34 +119,6 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
   The guide that opens from the <b>Click to view guide</b> banner in each organisation's branded Vantage Fit app. New users install the app, connect a device, learn each task type and join a team, then return to the app.<br>
   I moved the site from Lovable to Cloudflare with the same behaviour, then made it production-ready: WCAG 2.1 AA contrast, about 95% lighter feature images, a strict security policy, no third-party scripts, and zero console errors. One deployment serves every client's branded app.<br>
   <sub><a href="https://vfitwelcome.vanfit.workers.dev/"><b>Live Site (Cloudflare) ↗</b></a> &nbsp;•&nbsp; <a href="https://vfitwelcome.lovable.app/"><b>Original (Lovable) ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
-</p>
-
-<br>
-
-<!-- 4B International (client project, private repository) -->
-<h3>4B International Solar</h3>
-<p>Website for a rooftop solar installer in Assam · PM Surya Ghar</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
-  <img src="https://img.shields.io/badge/CI%2FCD-Guard_rails_+_auto_deploy-3b82f6?style=flat-square" alt="CI/CD with guard rails and auto deploy">&nbsp;
-  <img src="https://img.shields.io/badge/Security-Strict_CSP_+_HSTS-a3e635?style=flat-square" alt="Strict CSP and HSTS">
-</p>
-
-<p align="center">
-  <a href="https://workers.cloudflare.com" target="_blank" rel="noreferrer"><img src="assets/icons/cloudflare.svg" width="34" height="34" alt="Cloudflare Workers and R2"></a>&nbsp;
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="assets/icons/githubactions.svg" width="34" height="34" alt="GitHub Actions"></a>&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="assets/icons/nodejs.svg" width="34" height="34" alt="Node.js"></a>
-</p>
-
-<a href="https://4binternational.com/">
-  <img src="assets/screenshots/4binternational.webp" width="70%" alt="4B International website: hero with 250+ successful solar installations across Assam, Assamese tagline and a solar panel on grass" style="border-radius: 12px; border: 1px solid #30363d;">
-</a>
-
-<p align="left">
-  A bilingual (English and Assamese) site for an APDCL-empanelled installer. Visitors see the subsidy calculator, a district map of real installations with photos, a live estimate of how much power solar is producing in Assam right now, and five short care videos made for the client.<br>
-  It runs on Cloudflare Workers with videos streamed from R2. Every push runs tests and guard-rail checks in GitHub Actions before it deploys to the custom domain.<br>
-  <sub><a href="https://4binternational.com/"><b>Live Site ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
 </p>
 
 <br>
