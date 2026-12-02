@@ -153,7 +153,7 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <p align="center">
   <sub><b>OpenFettle</b> · Self-hosted Gym, Body-Weight & Nutrition Tracker with On-Device AI Vision</sub><br>
-  <sub><a href="https://github.com/rupal2k/openfettle"><b>Explore Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/releases/latest/download/app-release.apk"><b>Download Signed APK ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/blob/main/docs/ARCHITECTURE.md"><b>Architecture Docs ↗</b></a></sub>
+  <sub><a href="https://openfettle.scar9669.workers.dev/"><b>Website ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle"><b>Explore Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/releases/latest/download/app-release.apk"><b>Download Signed APK ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/blob/main/docs/ARCHITECTURE.md"><b>Architecture Docs ↗</b></a></sub>
 </p>
 
 <br>
