@@ -65,7 +65,7 @@ I am a customer success and implementation professional with 8+ years in custome
 **Experience**
 
 - **Technical Operations Lead**, Vantage Circle · Dec 2023 – Present
-- **Support Specialist I**, Vimeo · Sep 2022 – Dec 2023
+- **Support Specialist**, Vimeo · Sep 2022 – Dec 2023
 - **Client Success Specialist**, Vantage Circle · Sep 2021 – Sep 2022
 - **Sr. Executive, Operations & Support**, Vantage Circle · Jul 2019 – Sep 2021
 - **Customer Service Representative**, Groupon · Oct 2017 – Oct 2018
