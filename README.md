@@ -181,9 +181,8 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
   <img src="assets/screenshots/vfitwelcome.webp" width="100%" alt="Vantage Fit Welcome Site: hero section with the Vantage Fit logo, Get Started button and app screenshots" style="border-radius: 8px; border: 1px solid #30363d;">
 </a>
 
-<p align="left">
-  The guide that opens from the <b>Click to view guide</b> banner in each organisation's branded Vantage Fit app. New users install the app, connect a device, learn each task type and join a team, then return to the app.<br>
-  I moved the site from Lovable to Cloudflare with the same behaviour, then made it production-ready: WCAG 2.1 AA contrast, about 95% lighter feature images, a strict security policy, no third-party scripts, and zero console errors. One deployment serves every client's branded app.<br>
+<p align="center">
+  Shows new users how to install the app, connect a device and join a team. One site serves every client's branded app.<br>
   <sub><a href="https://vfitwelcome.vanfit.workers.dev/"><b>Live Site (Cloudflare) ↗</b></a> &nbsp;•&nbsp; <a href="https://vfitwelcome.lovable.app/"><b>Original (Lovable) ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
 </p>
 
@@ -211,9 +210,8 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <img src="assets/screenshots/clinical-verification-carousel.gif" width="100%" alt="Carousel of the modules with sample data: My events (employee chooses what HR may see), Verification queue, Case review with the diagnosis sealed, People and access, Occupational health (only with consent), Appointment requests, and QR codes" style="border-radius: 8px; border: 1px solid #30363d;">
 
-<p align="left">
-  Employers need proof that yearly health checks (annual, dental, eye, blood test) were done, but HR shouldn't hold the diagnosis. Here the employee submits a report and chooses, field by field, what HR may see. HR verifies the date, the doctor's registration and the clinic, then decides with a reason the employee can act on. The diagnosis stays sealed, and every view and decision goes to an audit log.<br>
-  Six modules across two jobs: employee submissions, an HR verification queue, people and access, and consent-only occupational health for employers; appointment requests by QR code and WhatsApp, and clinic-controlled QR codes for clinics. Role-based sign-in with JWT sessions, plus an Android demo app for employees. Shown with fictional sample data; no real health data yet.<br>
+<p align="center">
+  Employees choose what HR may see, the diagnosis stays sealed, and every view is logged. Shown with fictional sample data.<br>
   <sub>Private repository · Demo on request</sub>
 </p>
 
