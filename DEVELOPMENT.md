@@ -26,6 +26,7 @@ Or open [`preview.html`](preview.html) directly in any web browser.
 | Component | Config File / Script | Purpose |
 | :--- | :--- | :--- |
 | **Terminal Banner** | `scripts/banner.py` | Customize boot sequence log lines, system info spec sheet, role, and color themes. |
+| **Title & Section Headings** | `scripts/headline.py` | Set in HS Luna Obscura (Headspace Agency, SIL OFL 1.1), drawn as outlines. Run by hand with the font file; see the note at the top of the script. |
 | **Operational Radar** | `assets/skills.json` | Adjust score values (0–100) and labels for domain & operational competencies. |
 | **Technical Radar** | `assets/langmix.json` | Adjust score values (0–100) and labels for languages and infrastructure tooling. |
 | **Featured Projects** | `assets/projects.json` | Add or update public featured repositories and showcase descriptions. |

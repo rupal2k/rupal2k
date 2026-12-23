@@ -2,13 +2,13 @@
 
 <!-- OPENING LINE - stroke letters with scrolling gradient bands (scripts/headline.py) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Rupal Das: Client Success &amp; Technical Operations">
+  <source media="(prefers-color-scheme: dark)"  srcset="assets/hero-luna-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-luna-light.svg">
+  <img src="assets/hero-luna-dark.svg" width="100%" alt="Rupal Das: Client Success &amp; Technical Operations">
 </picture>
 
-<p><b>Client Success &amp; Technical Operations Lead at <a href="https://www.vantagecircle.com">Vantage Circle</a></b><br>
-Client success lead who also ships code: 15+ enterprise rollouts with zero missed go-lives, plus the automation and sites behind them.</p>
+<p><b>Technical Operations Lead at <a href="https://www.vantagecircle.com">Vantage Circle</a></b><br>
+Customer success and implementation for enterprise SaaS, from discovery and integration to go-live, adoption and renewal.</p>
 
 <br>
 
@@ -26,7 +26,7 @@ Client success lead who also ships code: 15+ enterprise rollouts with zero misse
   <a href="#featured-systems"><b>Featured Systems</b></a> &nbsp;•&nbsp;
   <a href="#college-projects"><b>College Projects</b></a> &nbsp;•&nbsp;
   <a href="#technical-stack"><b>Technical Stack</b></a> &nbsp;•&nbsp;
-  <a href="#github-telemetry"><b>GitHub Telemetry</b></a>
+  <a href="#github-telemetry"><b>GitHub Activity</b></a>
 </p>
 
 </div>
@@ -35,23 +35,60 @@ Client success lead who also ships code: 15+ enterprise rollouts with zero misse
 
 <div id="about-me"></div>
 
-## 📌 About Me
+<h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-about-light.svg">
+  <img src="assets/heading-about-dark.svg" alt="About Me">
+</picture>
+</h2>
 
-Based in India. I bridge enterprise client operations, scalable SaaS delivery, and applied automation — owning rollouts end-to-end from discovery and API integrations to go-live and operational telemetry.
+I am a customer success and implementation professional with 8+ years in customer-facing technology roles, 7+ of them in B2B SaaS. At Vantage Circle I run enterprise accounts across the Americas, the EU and India, working between clients, Product and Engineering. I am based in India and work remotely.
 
-- 🏢 **Enterprise SaaS Onboarding**: Managing end-to-end platform deployments across the Americas, Europe, and India for Fortune 500 and enterprise accounts (enterprise software, global business services and US energy sectors).
-- 🎓 **Applied AI for Business Operations**: Executive Program at **IIM Lucknow**, focusing on applying Generative AI and automated agent workflows to streamline client enablement and operations.
-- ⚡ **Technical Delivery & Integration**: Configuring platform customizations via Jenkins pipelines, validating RESTful integrations in Postman, and engineering SQL telemetry pipelines that anchor executive Quarterly Business Reviews (QBRs).
-- 🎯 **Proven Delivery Track Record**: 15+ complex enterprise rollouts delivered with **zero missed go-lives**, **20% SLA uplift** via structured P1/P2 escalation leadership, and **30% reduction in early-stage churn**.
-- 🤖 **Pragmatic Automation & Tooling**: Developing Python & edge utilities (FastAPI, Docker, Linux systemd) that convert manual support friction into deterministic pipelines.
-- 📜 **Certifications**: **Certified Scrum Master (CSM®)** · Google IT Support Professional.
-- 💬 Open to conversations around **enterprise SaaS onboarding, workflow automation, and pragmatic AI applications**.
+**Selected results**
+
+- **Retention:** about 95% gross revenue retention across an enterprise portfolio in three regions.
+- **Enterprise scale:** led onboarding for organisations of 30,000+ and 200,000+ employees.
+- **Faster onboarding:** cut onboarding training time by about 40% with GenAI-assisted enablement and support playbooks.
+- **Lower churn risk:** reduced early-stage churn risk by about 30% with onboarding plans tied to client KPIs.
+- **Customer satisfaction:** sustained 95%+ CSAT supporting enterprise and self-serve customers at Vimeo.
+
+**What I do**
+
+| Area | Focus |
+| :--- | :--- |
+| **Customer success** | Onboarding and adoption, customer health, QBRs, renewals, churn prevention, executive stakeholders |
+| **Implementation** | Discovery, requirements, solution design, configuration, data mapping, UAT and sign-off, go-live, hypercare |
+| **Technical** | SSO, HRIS integrations, REST APIs, SFTP data feeds, user provisioning, SQL, P1/P2 escalations |
+| **Tools** | Jira, Confluence, Salesforce, HubSpot Service Hub, Zendesk, Freshdesk, Postman, Jenkins, Claude Code |
+
+**Experience**
+
+- **Technical Operations Lead**, Vantage Circle · Dec 2023 – Present
+- **Support Specialist I**, Vimeo · Sep 2022 – Dec 2023
+- **Client Success Specialist**, Vantage Circle · Sep 2021 – Sep 2022
+- **Sr. Executive, Operations & Support**, Vantage Circle · Jul 2019 – Sep 2021
+- **Customer Service Representative**, Groupon · Oct 2017 – Oct 2018
+- **Technical Support & Project Associate**, Xtreme Webs · Mar 2016 – May 2017
+
+**Education and certifications**
+
+- Executive Programme in Generative AI for Business, IIM Lucknow, 2026
+- Bachelor of Computer Applications, West Bengal University of Technology, 2013
+- Certified ScrumMaster (CSM), Scrum Alliance
+- Google IT Support Specialization, Google / Coursera
 
 ---
 
 <div id="featured-systems"></div>
 
-## 🛠️ Featured Systems & Engineering
+<h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-systems-light.svg">
+  <img src="assets/heading-systems-dark.svg" alt="Featured Systems">
+</picture>
+</h2>
 
 <div id="flagship-engineering" align="center">
 
@@ -304,7 +341,13 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <div id="college-projects"></div>
 
-## 🎓 College Projects
+<h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-college-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-college-light.svg">
+  <img src="assets/heading-college-dark.svg" alt="College Projects">
+</picture>
+</h2>
 
 <div align="center">
 
@@ -330,7 +373,13 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <div id="technical-stack"></div>
 
-## ⚡ Technical Stack & Tooling
+<h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-stack-light.svg">
+  <img src="assets/heading-stack-dark.svg" alt="Technical Stack">
+</picture>
+</h2>
 
 <div align="center">
 
@@ -348,7 +397,13 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <div id="github-telemetry"></div>
 
-## 📊 Live GitHub Telemetry
+<h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/heading-telemetry-light.svg">
+  <img src="assets/heading-telemetry-dark.svg" alt="GitHub Activity">
+</picture>
+</h2>
 
 <div align="center">
 

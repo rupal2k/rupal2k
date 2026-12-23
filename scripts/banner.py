@@ -44,10 +44,10 @@ BOOT_LOGS = [
     (3.1, "ok", "postgresql-cluster.service [pg16]"),
     (3.5, "ok", "jenkins-webhook-agent.service"),
     (3.9, "ok", "rest-api-gateway.service (:443 TLS)"),
-    (4.4, "dim", "> NODE: IND-CCU [22.57°N, 88.36°E]"),
+    (4.4, "dim", "> NODE: INDIA [REMOTE]"),
     (4.9, "cyan", "> RUNLEVEL: 5 · MULTI-USER TARGET READY"),
     (5.4, "prompt", "rupal2k@enterprise:~$ ./init_ops.sh"),
-    (6.0, "accent", "↳ SLA ENFORCEMENT: 99.8% [ACTIVE]"),
+    (6.0, "accent", "↳ CLIENT ONBOARDING: ACTIVE"),
     (6.5, "accent", "↳ P1/P2 ESCALATION MONITOR: ONLINE"),
     (7.0, "online", "● ALL SYSTEMS NOMINAL · RUNNING"),
 ]
