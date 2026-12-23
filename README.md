@@ -84,36 +84,10 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 
 <br>
 
-<!-- Vantage Fit Welcome Site (company project, private repository) -->
-<h3>Vantage Fit Welcome Site</h3>
-<p>Onboarding guide for the Vantage Fit app · Vantage Circle</p>
-<p><b>Moved the onboarding site off Lovable with no change in behaviour; now WCAG 2.1 AA with zero console errors.</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
-  <img src="https://img.shields.io/badge/Accessibility-WCAG_2.1_AA-3b82f6?style=flat-square" alt="WCAG 2.1 AA">&nbsp;
-  <img src="https://img.shields.io/badge/Security-Strict_CSP_+_HSTS-a3e635?style=flat-square" alt="Strict CSP and HSTS">
-</p>
-
-<p align="center">
-  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="assets/icons/react.svg" width="34" height="34" alt="React"></a>&nbsp;
-  <a href="https://vite.dev" target="_blank" rel="noreferrer"><img src="assets/icons/vite.svg" width="34" height="34" alt="Vite"></a>&nbsp;
-  <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer"><img src="assets/icons/typescript.svg" width="34" height="34" alt="TypeScript"></a>&nbsp;
-  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="assets/icons/tailwindcss.svg" width="34" height="34" alt="Tailwind CSS"></a>&nbsp;
-  <a href="https://workers.cloudflare.com" target="_blank" rel="noreferrer"><img src="assets/icons/cloudflare.svg" width="34" height="34" alt="Cloudflare Workers"></a>
-</p>
-
-<a href="https://vfitwelcome.vanfit.workers.dev/">
-  <img src="assets/screenshots/vfitwelcome.webp" width="70%" alt="Vantage Fit Welcome Site: hero section with the Vantage Fit logo, Get Started button and app screenshots" style="border-radius: 12px; border: 1px solid #30363d;">
-</a>
-
-<p align="left">
-  The guide that opens from the <b>Click to view guide</b> banner in each organisation's branded Vantage Fit app. New users install the app, connect a device, learn each task type and join a team, then return to the app.<br>
-  I moved the site from Lovable to Cloudflare with the same behaviour, then made it production-ready: WCAG 2.1 AA contrast, about 95% lighter feature images, a strict security policy, no third-party scripts, and zero console errors. One deployment serves every client's branded app.<br>
-  <sub><a href="https://vfitwelcome.vanfit.workers.dev/"><b>Live Site (Cloudflare) ↗</b></a> &nbsp;•&nbsp; <a href="https://vfitwelcome.lovable.app/"><b>Original (Lovable) ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
-</p>
-
-<br>
+<!-- OpenFettle & Lucky Days Side-by-Side -->
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 
 <!-- OpenFettle (open source) -->
 <h3>OpenFettle</h3>
@@ -127,23 +101,94 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 </p>
 
 <p align="center">
-  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="assets/icons/react.svg" width="34" height="34" alt="React"></a>&nbsp;
-  <a href="https://vite.dev" target="_blank" rel="noreferrer"><img src="assets/icons/vite.svg" width="34" height="34" alt="Vite"></a>&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="assets/icons/nodejs.svg" width="34" height="34" alt="Node.js"></a>&nbsp;
-  <a href="https://nginx.org" target="_blank" rel="noreferrer"><img src="assets/icons/nginx.svg" width="34" height="34" alt="nginx"></a>&nbsp;
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="assets/icons/docker.svg" width="34" height="34" alt="Docker"></a>&nbsp;
-  <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="34" height="34" alt="Android (Capacitor)"></a>
+  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="assets/icons/react.svg" width="32" height="32" alt="React"></a>&nbsp;
+  <a href="https://vite.dev" target="_blank" rel="noreferrer"><img src="assets/icons/vite.svg" width="32" height="32" alt="Vite"></a>&nbsp;
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="assets/icons/nodejs.svg" width="32" height="32" alt="Node.js"></a>&nbsp;
+  <a href="https://nginx.org" target="_blank" rel="noreferrer"><img src="assets/icons/nginx.svg" width="32" height="32" alt="nginx"></a>&nbsp;
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="assets/icons/docker.svg" width="32" height="32" alt="Docker"></a>&nbsp;
+  <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="32" height="32" alt="Android (Capacitor)"></a>
 </p>
 
 <a href="https://openfettle.dpdns.org/">
-  <img src="assets/screenshots/openfit-carousel.gif" width="340" alt="OpenFettle App Walkthrough Carousel" style="border-radius: 12px; border: 1px solid #30363d;">
+  <img src="assets/screenshots/openfit-carousel.gif" width="340" alt="OpenFettle App Walkthrough Carousel" style="border-radius: 8px; border: 1px solid #30363d;">
 </a>
 
 <p align="center">
   <sub><a href="https://openfettle.dpdns.org/"><b>Website ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle"><b>Explore Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/releases/latest/download/app-release.apk"><b>Download Signed APK ↗</b></a> &nbsp;•&nbsp; <a href="https://github.com/rupal2k/openfettle/blob/main/docs/ARCHITECTURE.md"><b>Architecture Docs ↗</b></a></sub>
 </p>
 
+</td>
+<td width="50%" align="center" valign="top">
+
+<!-- Lucky Days (personal project, private repository) -->
+<h3>Lucky Days</h3>
+<p>Numerology calendar for picking good dates · Vedic, Abjad and Biblical traditions</p>
+<p><b>Checks any wedding, move or launch date against your birth numbers, without your birth date leaving the browser.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
+  <img src="https://img.shields.io/badge/Framework-Next.js_16-3b82f6?style=flat-square" alt="Next.js 16">&nbsp;
+  <img src="https://img.shields.io/badge/AI_readings-Gemini-f97316?style=flat-square" alt="AI readings by Gemini">&nbsp;
+  <img src="https://img.shields.io/badge/Privacy-Birth_date_stays_on_device-a3e635?style=flat-square" alt="Birth date stays on the device">
+</p>
+
+<p align="center">
+  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="assets/icons/react.svg" width="32" height="32" alt="React"></a>&nbsp;
+  <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer"><img src="assets/icons/typescript.svg" width="32" height="32" alt="TypeScript"></a>&nbsp;
+  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="assets/icons/tailwindcss.svg" width="32" height="32" alt="Tailwind CSS"></a>&nbsp;
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="assets/icons/docker.svg" width="32" height="32" alt="Docker"></a>
+</p>
+
+<a href="https://feelucky.vercel.app/">
+  <img src="assets/screenshots/luckydays-mobile.webp" width="340" alt="Lucky Days on a phone: gold emblem, the heading Find the days that favour you, and a form with date of birth and a choice of Vedic, Abjad or Biblical" style="border-radius: 8px; border: 1px solid #30363d;">
+</a>
+
+<p align="center">
+  <sub><a href="https://feelucky.vercel.app/"><b>Live Site ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
+</p>
+
+</td>
+</tr>
+</table>
+
 <br>
+
+<!-- Vantage Fit & Clinical Event Verification Side-by-Side -->
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+
+<!-- Vantage Fit Welcome Site (company project, private repository) -->
+<h3>Vantage Fit Welcome Site</h3>
+<p>Onboarding guide for the Vantage Fit app · Vantage Circle</p>
+<p><b>Moved the onboarding site off Lovable with no change in behaviour; now WCAG 2.1 AA with zero console errors.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
+  <img src="https://img.shields.io/badge/Accessibility-WCAG_2.1_AA-3b82f6?style=flat-square" alt="WCAG 2.1 AA">&nbsp;
+  <img src="https://img.shields.io/badge/Security-Strict_CSP_+_HSTS-a3e635?style=flat-square" alt="Strict CSP and HSTS">
+</p>
+
+<p align="center">
+  <a href="https://react.dev" target="_blank" rel="noreferrer"><img src="assets/icons/react.svg" width="32" height="32" alt="React"></a>&nbsp;
+  <a href="https://vite.dev" target="_blank" rel="noreferrer"><img src="assets/icons/vite.svg" width="32" height="32" alt="Vite"></a>&nbsp;
+  <a href="https://www.typescriptlang.org" target="_blank" rel="noreferrer"><img src="assets/icons/typescript.svg" width="32" height="32" alt="TypeScript"></a>&nbsp;
+  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer"><img src="assets/icons/tailwindcss.svg" width="32" height="32" alt="Tailwind CSS"></a>&nbsp;
+  <a href="https://workers.cloudflare.com" target="_blank" rel="noreferrer"><img src="assets/icons/cloudflare.svg" width="32" height="32" alt="Cloudflare Workers"></a>
+</p>
+
+<a href="https://vfitwelcome.vanfit.workers.dev/">
+  <img src="assets/screenshots/vfitwelcome.webp" width="100%" alt="Vantage Fit Welcome Site: hero section with the Vantage Fit logo, Get Started button and app screenshots" style="border-radius: 8px; border: 1px solid #30363d;">
+</a>
+
+<p align="left">
+  The guide that opens from the <b>Click to view guide</b> banner in each organisation's branded Vantage Fit app. New users install the app, connect a device, learn each task type and join a team, then return to the app.<br>
+  I moved the site from Lovable to Cloudflare with the same behaviour, then made it production-ready: WCAG 2.1 AA contrast, about 95% lighter feature images, a strict security policy, no third-party scripts, and zero console errors. One deployment serves every client's branded app.<br>
+  <sub><a href="https://vfitwelcome.vanfit.workers.dev/"><b>Live Site (Cloudflare) ↗</b></a> &nbsp;•&nbsp; <a href="https://vfitwelcome.lovable.app/"><b>Original (Lovable) ↗</b></a> &nbsp;•&nbsp; Private repository</sub>
+</p>
+
+</td>
+<td width="50%" align="center" valign="top">
 
 <!-- Clinical Event Verification (proposal, private repository) -->
 <h3>Clinical Event Verification</h3>
@@ -157,20 +202,24 @@ Based in India. I bridge enterprise client operations, scalable SaaS delivery, a
 </p>
 
 <p align="center">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="assets/icons/python.svg" width="34" height="34" alt="Python"></a>&nbsp;
-  <a href="https://fastapi.tiangolo.com" target="_blank" rel="noreferrer"><img src="assets/icons/fastapi.svg" width="34" height="34" alt="FastAPI"></a>&nbsp;
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="assets/icons/postgres.svg" width="34" height="34" alt="PostgreSQL"></a>&nbsp;
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="assets/icons/docker.svg" width="34" height="34" alt="Docker"></a>&nbsp;
-  <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="34" height="34" alt="Android (Capacitor)"></a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="assets/icons/python.svg" width="32" height="32" alt="Python"></a>&nbsp;
+  <a href="https://fastapi.tiangolo.com" target="_blank" rel="noreferrer"><img src="assets/icons/fastapi.svg" width="32" height="32" alt="FastAPI"></a>&nbsp;
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="assets/icons/postgres.svg" width="32" height="32" alt="PostgreSQL"></a>&nbsp;
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"><img src="assets/icons/docker.svg" width="32" height="32" alt="Docker"></a>&nbsp;
+  <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="32" height="32" alt="Android (Capacitor)"></a>
 </p>
 
-<img src="assets/screenshots/clinical-verification-carousel.gif" width="70%" alt="Carousel of the modules with sample data: My events (employee chooses what HR may see), Verification queue, Case review with the diagnosis sealed, People and access, Occupational health (only with consent), Appointment requests, and QR codes" style="border-radius: 12px; border: 1px solid #30363d;">
+<img src="assets/screenshots/clinical-verification-carousel.gif" width="100%" alt="Carousel of the modules with sample data: My events (employee chooses what HR may see), Verification queue, Case review with the diagnosis sealed, People and access, Occupational health (only with consent), Appointment requests, and QR codes" style="border-radius: 8px; border: 1px solid #30363d;">
 
 <p align="left">
   Employers need proof that yearly health checks (annual, dental, eye, blood test) were done, but HR shouldn't hold the diagnosis. Here the employee submits a report and chooses, field by field, what HR may see. HR verifies the date, the doctor's registration and the clinic, then decides with a reason the employee can act on. The diagnosis stays sealed, and every view and decision goes to an audit log.<br>
   Six modules across two jobs: employee submissions, an HR verification queue, people and access, and consent-only occupational health for employers; appointment requests by QR code and WhatsApp, and clinic-controlled QR codes for clinics. Role-based sign-in with JWT sessions, plus an Android demo app for employees. Shown with fictional sample data; no real health data yet.<br>
   <sub>Private repository · Demo on request</sub>
 </p>
+
+</td>
+</tr>
+</table>
 
 <br>
 
