@@ -10,9 +10,12 @@
 <p><b>Technical Operations Lead at <a href="https://www.vantagecircle.com">Vantage Circle</a></b><br>
 Customer success and implementation for enterprise SaaS, from discovery and integration to go-live, adoption and renewal.</p>
 
+<p>The best way to reach me is <a href="https://www.linkedin.com/in/rupal-das-03ba082a/">LinkedIn</a> or <a href="mailto:rupal2k@gmail.com">email</a>.</p>
+
 <br>
 
 <!-- PROFESSIONAL SOCIALS & CREDENTIALS -->
+<a href="https://youtu.be/BOTmEdHwYrc"><img src="https://img.shields.io/badge/Watch_my_intro-a3e635?style=for-the-badge" alt="Watch my intro video"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/rupal-das-03ba082a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://rupalportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=a3e635" alt="Portfolio"></a>&nbsp;&nbsp;
 <a href="mailto:rupal2k@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=a3e635" alt="Email"></a>&nbsp;&nbsp;
@@ -133,7 +136,7 @@ I am a customer success and implementation professional with 8+ years in custome
 <!-- OpenFettle (open source) -->
 <h3>OpenFettle</h3>
 <p>Self-hosted gym, body-weight and nutrition tracker with on-device AI vision · Open source · <a href="https://openfettle.dpdns.org/">openfettle.dpdns.org</a></p>
-<p><b>Built and released on my own: Android and iPhone apps, a marketing site and a video tour.</b></p>
+<p><b>Built and released on my own: an Android app, an iPhone build for sideloading, a marketing site and a video tour.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Status: live">&nbsp;
@@ -151,7 +154,7 @@ I am a customer success and implementation professional with 8+ years in custome
 </p>
 
 <a href="https://openfettle.dpdns.org/">
-  <img src="assets/screenshots/openfit-carousel.gif" width="340" alt="OpenFettle App Walkthrough Carousel" style="border-radius: 8px; border: 1px solid #30363d;">
+  <img src="assets/screenshots/openfettle-carousel-lite.webp" width="340" alt="OpenFettle App Walkthrough Carousel" style="border-radius: 8px; border: 1px solid #30363d;">
 </a>
 
 <p align="center">
@@ -249,7 +252,7 @@ I am a customer success and implementation professional with 8+ years in custome
   <a href="https://capacitorjs.com" target="_blank" rel="noreferrer"><img src="assets/icons/androidstudio.svg" width="32" height="32" alt="Android (Capacitor)"></a>
 </p>
 
-<img src="assets/screenshots/clinical-verification-carousel.gif" width="100%" alt="Carousel of the modules with sample data: My events (employee chooses what HR may see), Verification queue, Case review with the diagnosis sealed, People and access, Occupational health (only with consent), Appointment requests, and QR codes" style="border-radius: 8px; border: 1px solid #30363d;">
+<img src="assets/screenshots/clinical-verification-lite.webp" width="100%" alt="Carousel of the modules with sample data: My events (employee chooses what HR may see), Verification queue, Case review with the diagnosis sealed, People and access, Occupational health (only with consent), Appointment requests, and QR codes" style="border-radius: 8px; border: 1px solid #30363d;">
 
 <p align="center">
   Employees choose what HR may see, the diagnosis stays sealed, and every view is logged. Shown with fictional sample data.<br>
@@ -289,12 +292,12 @@ I am a customer success and implementation professional with 8+ years in custome
 </p>
 
 <a href="https://github.com/rupal2k/aegis-ai">
-  <img src="assets/screenshots/aegis-carousel.gif" width="100%" alt="Aegis AI walkthrough: underwriter workbench, SHAP risk attribution, HR wellness portal" style="border-radius: 8px; border: 1px solid #30363d;">
+  <img src="assets/screenshots/aegis-carousel-lite.webp" width="100%" alt="Aegis AI walkthrough: underwriter workbench, SHAP risk attribution, HR wellness portal" style="border-radius: 8px; border: 1px solid #30363d;">
 </a>
 
 <p align="center">
   <sub><b>Aegis AI</b> · Health Risk Scoring & Underwriting Analytics</sub><br>
-  <sub><a href="https://github.com/rupal2k/aegis-ai"><b>Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://huggingface.co/spaces/Rupa2k/aegis-ai"><b>Live Demo ↗</b></a></sub>
+  <sub><a href="https://github.com/rupal2k/aegis-ai"><b>Repository ↗</b></a> &nbsp;•&nbsp; <a href="https://huggingface.co/spaces/Rupa2k/aegis-ai"><b>Live Demo ↗</b></a> (may take a minute to start)</sub>
 </p>
 
 </td>
@@ -327,7 +330,7 @@ I am a customer success and implementation professional with 8+ years in custome
 </a>
 
 <a href="https://github.com/rupal2k/pinet">
-  <img src="assets/screenshots/pinet-carousel-redacted.gif" width="100%" alt="PINET walkthrough: desktop, media centre, Spotifast, Winamp player, browser, e-ink dashboard" style="border-radius: 8px; border: 1px solid #30363d;">
+  <img src="assets/screenshots/pinet-carousel-lite.webp" width="100%" alt="PINET walkthrough: desktop, media centre, Spotifast, Winamp player, browser, e-ink dashboard" style="border-radius: 8px; border: 1px solid #30363d;">
 </a>
 
 <p align="center">
@@ -365,7 +368,7 @@ I am a customer success and implementation professional with 8+ years in custome
   <img src="https://img.shields.io/badge/Chassis-4x4_Crawler_%2B_Tank-22c55e?style=flat-square" alt="4x4 rock crawler and tank chassis">
 </p>
 
-<img src="assets/screenshots/kyra-carousel.gif" width="340" alt="Kyra build photos: Raspberry Pi 3B on a 4x4 rock crawler with Pi Camera, HC-SR04 sensor and phone control, plus the tracked tank version" style="border-radius: 12px; border: 1px solid #30363d;">
+<img src="assets/screenshots/kyra-carousel-lite.webp" width="340" alt="Kyra build photos: Raspberry Pi 3B on a 4x4 rock crawler with Pi Camera, HC-SR04 sensor and phone control, plus the tracked tank version" style="border-radius: 12px; border: 1px solid #30363d;">
 
 <p align="left">
   A rock-crawler rover rebuilt around a Raspberry Pi 3B: live camera, lights and motors all controlled over the network, driven through a Pi Motor HAT, with an HC-SR04 ultrasonic sensor for range sensing in reverse.<br>Built in two versions: the 4x4 rock crawler and a tracked tank.
@@ -410,15 +413,6 @@ I am a customer success and implementation professional with 8+ years in custome
 </h2>
 
 <div align="center">
-
-<!-- TERMINAL BANNER (dark/light adaptive), moved here from the header -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="rupal.sh --live">
-</picture>
-
-<br><br>
 
 <table>
 <tr>
