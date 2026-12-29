@@ -17,7 +17,6 @@ Customer success and implementation for enterprise SaaS, from discovery and inte
 <!-- PROFESSIONAL SOCIALS & CREDENTIALS -->
 <a href="https://youtu.be/BOTmEdHwYrc"><img src="https://img.shields.io/badge/Watch_my_intro-a3e635?style=for-the-badge" alt="Watch my intro video"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/rupal-das-03ba082a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
-<a href="https://rupalportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=a3e635" alt="Portfolio"></a>&nbsp;&nbsp;
 <a href="mailto:rupal2k@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=a3e635" alt="Email"></a>&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Certified_Scrum_Master-009FDA?style=for-the-badge" alt="Certified Scrum Master">&nbsp;&nbsp;
 <a href="https://www.youtube.com/@wand3ring_monk859" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
