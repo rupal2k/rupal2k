@@ -21,12 +21,6 @@ Customer success and implementation for enterprise SaaS, from discovery and inte
 
 <br><br>
 
-<!-- INTRO VIDEO QR (assets/qr-intro-video.png encodes the same link) -->
-<a href="https://youtu.be/BOTmEdHwYrc"><img src="assets/qr-intro-video.png" width="160" height="160" alt="QR code for the intro video of Rupal Das on YouTube"></a><br>
-<sub>Scan or <a href="https://youtu.be/BOTmEdHwYrc"><b>watch my intro video ↗</b></a></sub>
-
-<br><br>
-
 <p align="center">
   <a href="#about-me"><b>About Me</b></a> &nbsp;•&nbsp;
   <a href="#featured-systems"><b>Featured Systems</b></a> &nbsp;•&nbsp;
@@ -67,6 +61,10 @@ I am a customer success and implementation professional with 8+ years in custome
 | **Implementation** | Discovery, requirements, solution design, configuration, data mapping, UAT and sign-off, go-live, hypercare |
 | **Technical** | SSO, HRIS integrations, REST APIs, SFTP data feeds, user provisioning, SQL, P1/P2 escalations |
 | **Tools** | Jira, Confluence, Salesforce, HubSpot Service Hub, Zendesk, Freshdesk, Postman, Jenkins, Claude Code |
+
+<!-- INTRO VIDEO QR, floats beside Experience and Education (assets/qr-intro-video.png encodes the same link) -->
+<p><a href="https://youtu.be/BOTmEdHwYrc"><img align="right" src="assets/qr-intro-video.png" width="22%" alt="QR code for the intro video of Rupal Das on YouTube"></a>
+<b>Intro video:</b> <a href="https://youtu.be/BOTmEdHwYrc"><b>watch it on YouTube ↗</b></a> or scan the code.</p>
 
 **Experience**
 
