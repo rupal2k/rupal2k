@@ -21,6 +21,12 @@ Customer success and implementation for enterprise SaaS, from discovery and inte
 
 <br><br>
 
+<!-- INTRO VIDEO QR (assets/qr-intro-video.png encodes the same link) -->
+<a href="https://youtu.be/BOTmEdHwYrc"><img src="assets/qr-intro-video.png" width="160" height="160" alt="QR code for the intro video of Rupal Das on YouTube"></a><br>
+<sub>Scan or <a href="https://youtu.be/BOTmEdHwYrc"><b>watch my intro video ↗</b></a></sub>
+
+<br><br>
+
 <p align="center">
   <a href="#about-me"><b>About Me</b></a> &nbsp;•&nbsp;
   <a href="#featured-systems"><b>Featured Systems</b></a> &nbsp;•&nbsp;
