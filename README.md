@@ -64,8 +64,8 @@ I am a customer success and implementation professional with 8+ years in custome
 | **Technical** | SSO, HRIS integrations, REST APIs, SFTP data feeds, user provisioning, SQL, P1/P2 escalations |
 | **Tools** | Jira, Confluence, Salesforce, HubSpot Service Hub, Zendesk, Freshdesk, Postman, Jenkins, Claude Code |
 
-<!-- INTRO VIDEO QR, floats beside Experience and Education (assets/qr-intro-video.png encodes the same link) -->
-<p><a href="https://youtu.be/BOTmEdHwYrc"><img align="right" src="assets/qr-intro-video.png" width="22%" alt="QR code for the intro video of Rupal Das on YouTube"></a>
+<!-- INTRO VIDEO QR, floats beside Experience and Education (assets/qr-intro-video-*.png encode the same link) -->
+<p><a href="https://youtu.be/BOTmEdHwYrc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qr-intro-video-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/qr-intro-video-light.png"><img align="right" src="assets/qr-intro-video-dark.png" width="22%" alt="QR code for the intro video of Rupal Das on YouTube"></picture></a>
 <b>Intro video:</b> <a href="https://youtu.be/BOTmEdHwYrc"><b>watch it on YouTube ↗</b></a> or scan the code.</p>
 
 **Experience**
